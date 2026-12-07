@@ -28,6 +28,15 @@ The type can be set to:
 
 The original URI where updates should be pulled from.
 
+### fallback: uri
+
+The original URI of a downloaded source.
+```
+fallback: https://www.youtube.com/watch?v=n5vjV4hwRxo
+
+source: video.mp4
+```
+
 ### source: uri or tracks
 
 The source of the track.
