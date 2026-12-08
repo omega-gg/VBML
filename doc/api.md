@@ -150,12 +150,22 @@ SET queryData q t
 
 Returns `value` as a number.
 
+A number used as text takes its shortest form, so `100000` reads `1e+05`.
+
 ### TIME [text format]: number
 
 Returns `text` as a number of milliseconds since the start of the day, read with a Qt time `format`.
 Without parameters it returns the current time.
 ```
 SET duration (TIME duration "m:ss")
+```
+
+### TIME_TEXT msecs format: string
+
+Returns `msecs`, a number of milliseconds since the start of the day, as text written with a Qt
+time `format`.
+```
+SET time (TIME_TEXT 254959 "HH:mm:ss,zzz")
 ```
 
 ### DATE [text format]: number

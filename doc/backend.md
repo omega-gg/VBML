@@ -65,6 +65,7 @@ The functions you can use in the backend scripts are listed in the [API](api.md)
 - Retrieve video tracks from a search engine (like DuckDuckGo)
 - Access videos from a web service (like Youtube)
 - Retrieve video subtitles (like OpenSubtitles)
+- Convert subtitles to SRT, the format players read, in EXTRACT_ITEM (like Youtube)
 - Retrieve video covers (like TMDB)
 
 ## Samples
